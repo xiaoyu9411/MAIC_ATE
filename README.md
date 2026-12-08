@@ -19,7 +19,7 @@ The competitor shares these CSV files without disclosing IPD.
 
 #### Option B: The Competitor Calculates the Summaries Independently
 
-The competitor may use other statistical software to calculate the required quantities and provide them using our CSV templates. The templates are available in the **model functions** folder.
+The competitor may use other statistical software to calculate the required quantities. We can organize them using our CSV templates. The templates are available in the **model functions** folder.
 
 The arm-level CSV should contain the following columns:
 
