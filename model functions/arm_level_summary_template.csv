@@ -1,0 +1,3 @@
+"outcome","n_total","active_label","comparator_label","ess_weighted","arm","endpoint","n","estimate_u","estimate_w","variance_u","variance_w","cov_uw"
+"binary",300,"B","C",97.6009117316877,"active","risk",150,0.433333333333333,0.335461906394231,0.00163703703703704,0.00362039031718973,0.00148618143835053
+,,,,,"comparator","risk",150,0.833333333333335,0.783859861682884,0.000925925925925924,0.00253740401602438,0.00112949052616916
